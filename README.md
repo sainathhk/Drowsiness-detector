@@ -9,7 +9,7 @@
 
 This project is not just a normal **Driver Drowsiness Detector**.
 
-It is a **real-time AI-powered driver monitoring and emergency response system** designed to detect:
+It is a **real-time 🚗 AI-Based Driver Drowsiness Detection & Silent Emergency Alert System** designed to detect:
 
 - Driver drowsiness
 - Eye closure patterns
@@ -206,11 +206,6 @@ Focused on improving:
 - Processing efficiency
 - Real-world robustness
 
----
-
-# 📷 Demo
-
-(Add screenshots / demo GIFs here)
 
 ---
 
